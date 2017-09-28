@@ -1,4 +1,3 @@
-# Proyecto grupo 1
 ### Useful git commands
 ```sh
 $ git checkout -b 'godie007' # para crear rama
